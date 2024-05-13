@@ -1,1 +1,2 @@
-Welcome to the babbl wiki!
+# babbl
+-a versatile Messaging interface-
