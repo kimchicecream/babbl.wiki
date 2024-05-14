@@ -47,12 +47,13 @@ Table Messages {
 ```
 Messages are sent within channels are stored in the Messages table, which include a reference to the user who sent the message ('userId') and the channel it was sent in ('channelId').
 
-
+## Reactions Table
 Table Reactions {
   id int [primary key]
   messageId int
   userId int
 }
+User reactions to messages are stored in the Reactions table, which includes references to both the message bring being reacted to ('messageId') and the user who reacted ('userId').
 
 Table ServerMembership {
   id int [primary key]
