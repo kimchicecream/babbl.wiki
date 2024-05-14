@@ -23,6 +23,7 @@ Table Servers {
   id int [primary key]
   name varchar
   creatorId int
+  description varchar(2000)
   imageUrl varchar
 }
 ```
