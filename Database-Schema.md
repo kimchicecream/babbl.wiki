@@ -12,9 +12,10 @@ Table Users {
   email varchar
   username varchar
   hashedPassword varchar
+  imageUrl varchar
 }
 ```
-The Users table stores user information such as their names, email addresses, and usernames, along with a hashed password for authentication. Each user has a unique identifier ('id') as the primary key.
+The Users table stores user information such as their names, email addresses, and usernames, profile pictures ('imageUrl'), along with a hashed password for authentication. Each user has a unique identifier ('id') as the primary key.
 
 ## Servers Table
 ```
@@ -22,9 +23,10 @@ Table Servers {
   id int [primary key]
   name varchar
   creatorId int
+  imageUrl varchar
 }
 ```
-The Servers table stores the name of the server and a unique creatorId that traces back to the userId who made the server. Each server has a unique identifier ('id') as the primary key.
+The Servers table stores the name of the server, server picture ('imageUrl'), and a unique creatorId that traces back to the userId who made the server. Each server has a unique identifier ('id') as the primary key.
 
 ## Channels Table
 ```
@@ -43,9 +45,10 @@ Table Messages {
   id int [primary key]
   userId int
   channelId int
+  imageUrl varchar
 }
 ```
-Messages are sent within channels are stored in the Messages table, which include a reference to the user who sent the message ('userId') and the channel it was sent in ('channelId').
+Messages are sent within channels are stored in the Messages table, which include a reference to the user who sent the message ('userId') and the channel it was sent in ('channelId'). It also includes a imageUrl column that implements a feature to send pictures are messages.
 
 ## Reactions Table
 Table Reactions {
@@ -55,24 +58,18 @@ Table Reactions {
 }
 User reactions to messages are stored in the Reactions table, which includes references to both the message bring being reacted to ('messageId') and the user who reacted ('userId').
 
+## Server Membership Table
 Table ServerMembership {
   id int [primary key]
   userId int
   serverId int
 }
+User memberships to servers are stored in the ServerMembership table. It references the user ('userId') and the server they are a part of ('serverId').
 
+## Channel
 Table ChannelMembership {
   id int [primary key]
   userId int
   channelId int
 }
-
-Ref: Users.id < ServerMembership.userId
-Ref: Users.id < ChannelMembership.userId
-Ref: Users.id < Reactions.userId
-Ref: Users.id < Messages.userId
-Ref: Servers.id < ServerMembership.serverId
-Ref: Servers.id < Channels.serverId
-Ref: Channels.id < ChannelMembership.channelId
-Ref: Channels.id < Messages.channelId
-Ref: Messages.id < Reactions.messageId
+User memberships to channels are stored in the ChannelMembership table. It references the user ('userId') and the channel they are a part of ('channelId').
