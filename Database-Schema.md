@@ -24,20 +24,29 @@ Table Servers {
   creatorId int
 }
 ```
-The servers table stores the name of the server and a unique creatorId that traces back to the userId who made the server. Each server has a unique identifier ('id') as the primary key.
+The Servers table stores the name of the server and a unique creatorId that traces back to the userId who made the server. Each server has a unique identifier ('id') as the primary key.
 
+## Channels Table
+```
 Table Channels {
   id int [primary key]
   name varchar
   serverId int
   creatorId int
 }
+```
+The channels are specific to servers and are stored in the Channels table, which includes the name of the channel and references to both the server it belongs to ('serverId') and the user who created it ('creatorId'). Each channel has a unique identifier ('id') as the primary key.
 
+## Messages Table
+```
 Table Messages {
   id int [primary key]
   userId int
   channelId int
 }
+```
+Messages are sent within channels are stored in the Messages table, which include a reference to the user who sent the message ('userId') and the channel it was sent in ('channelId').
+
 
 Table Reactions {
   id int [primary key]
