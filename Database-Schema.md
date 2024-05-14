@@ -51,25 +51,31 @@ Table Messages {
 Messages are sent within channels are stored in the Messages table, which include a reference to the user who sent the message ('userId') and the channel it was sent in ('channelId'). It also includes a imageUrl column that implements a feature to send pictures are messages.
 
 ## Reactions Table
+```
 Table Reactions {
   id int [primary key]
   messageId int
   userId int
 }
+```
 User reactions to messages are stored in the Reactions table, which includes references to both the message bring being reacted to ('messageId') and the user who reacted ('userId').
 
 ## Server Membership Table
+```
 Table ServerMembership {
   id int [primary key]
   userId int
   serverId int
 }
+```
 User memberships to servers are stored in the ServerMembership table. It references the user ('userId') and the server they are a part of ('serverId').
 
 ## Channel
+```
 Table ChannelMembership {
   id int [primary key]
   userId int
   channelId int
 }
+```
 User memberships to channels are stored in the ChannelMembership table. It references the user ('userId') and the channel they are a part of ('channelId').
