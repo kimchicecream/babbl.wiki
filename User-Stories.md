@@ -1,6 +1,6 @@
 # User Stories
 
-This page describes the functionality of babbl through the eyes of a user.
+This page describes the functionality of babbl through the eyes of a user!
 
 ## Overall Functionality
 
