@@ -64,3 +64,23 @@ This page describes the functionality of babbl through the eyes of a user.
   -	Next to each message I have sent, there should be a "Delete" option.
   -	Clicking "Delete" should prompt a confirmation modal asking if I am sure I want to delete the message.
   -	Upon confirming, the message should be removed from the channel immediately without refreshing.
+
+## Reactions
+Reactions can only exist on messages.
+### Reacting to a message
+- As a logged-in user in a channel where I can send my own and view other's messages, I can react (or add an emoji) to any of the messages in that channel, as well as any other channel on any other server.
+  - All messages have a default grayed-out 'reaction icon' button. This button comes into view when hovered over a specific message. When pressed/clicked, a reaction selection modal pops up for me to choose a reaction to attach onto that specific message.
+  - After clicking a reaction from the reaction selection modal, the modal disappears and a reaction takes the place of the default grayed-out 'reaction icon' button. My added reaction is still a button that when hovered over, is highlighted. The highlight indicates that it can be pressed again. What happens when I press it again?
+
+### Removing a reaction from a message
+- Removing a reaction is as simple _clicking again_ on my added reaction. The reaction is essentially a button that gets highlighted when hovered over. 
+- I cannot remove a reaction that I did not make.
+
+### Adding more reactions
+- I want to express myself a bit more to a cheerful message. I already reacted to that cheerful message with a smiley face, but want to add another 'thumbs up' icon. When I hover over my smiley face reaction, another button comes into view right next to that smiley face reaction. When I pressed on that button, it opens up a reaction selection modal for me to add more reactions.
+  - After clicking a reaction, the reaction selection modal disappears and now I see two reactions on a single message. They are both dedicated buttons to that reaction icon so anyone else can add onto it.
+
+### Reaction count
+- I sent a cheerful message to a channel and another user reacted with a heart reaction. The message got a lot of attention and many others gave heart reactions to my cheerful message.
+  - As people gave the same heart reaction to my message, a number showed up in that reaction button. When it was just a single heart reaction, there were no numbers displayed in the reaction button. I can safely assume that when at least 2 other users react with the same reaction icon, the count for it displays in the reaction button.
+
