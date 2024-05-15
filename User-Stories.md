@@ -134,10 +134,10 @@ Below is a description of the functionality of babbl. Any changes initiated by a
 
 ### Updating Messages
 -    As a logged-in user in a channel I joined, I want to be able to edit messages I have sent so that I can correct errors or update information.
-  -	Next to each message I have sent, there should be an "Edit" option upon hover.
-  -	Clicking "Edit" should replace the message with a text input containing the current message content, allowing me to make modifications.
-  -	I should be able to submit the updated message by pressing the "Enter" key.
-  -	The updated message should immediately reflect in the channel, and there should be an indication ("edited") that the message has been modified.
+  -     Next to each message I have sent, there should be an "Edit" option upon hover.
+  -     Clicking "Edit" should replace the message with a text input containing the current message content, allowing me to make modifications.
+  -     I should be able to submit the updated message by pressing the "Enter" key.
+  -     The updated message should immediately reflect in the channel, and there should be an indication ("edited") that the message has been modified.
 
 ### Deleting Messages
 - As a logged-in user in a channel I joined, I should be able to delete messages I have sent.
