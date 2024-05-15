@@ -23,10 +23,11 @@
   - Dedicated update button when server icon is right-clicked
 
 ## 3. Channels
-- Users are able to view all channels in a server.
-- Users are able to create new channels in a server they own.
-- Users are able to update channels they created.
-- Users are able to delete channels they created.
+- Users are able to view all channels in a server and the contents in each specific channel.
+  - Users can only send messages after clicking the join button.
+  - IF Server Owner: Hovering over a channel gives options to delete/update a channel
+  - IF Server Member: Hovering over a channel gives options to join (if not joined) and leave (if joined).
+- Only Server Owners can create channels.
   
 ## 4. Messages
 - Users are able to view all messages in a channel.
