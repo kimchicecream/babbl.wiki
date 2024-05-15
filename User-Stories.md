@@ -123,7 +123,7 @@ Below is a description of the functionality of babbl. Any changes initiated by a
 - As a logged-in user in a channel that I joined, I should be able to view all messages in the channel so that I can follow discussions and interact with other members.
   -	I should be able to scroll through the history of messages in the channel.
   -	Messages should show the time of posting, the username of the sender, and the profile picture of the sender.
-  -     Each message should display the associated reactions (if any).
+  -     Each message should display the associated reactions.
   -	New messages should appear in real-time without needing to refresh the page.
 
 ### Creating New Messages
