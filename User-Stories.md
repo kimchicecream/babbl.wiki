@@ -6,54 +6,50 @@ This page describes the functionality of babbl through the eyes of a user.
 
 ### Sign Up
 
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the sign-up form.
-      * So that I can seamlessly access the site's functionality
+* As an unregistered and unauthorized user, I should be able to sign up for the website by clicking the "Sign Up" button.
+  * When I click the "Sign Up" button, a modal appears that contains the signup form
+    * The form has fields for my email, username, first name, last name, password, and profile image upload. Below is a "Submit" button.
+    * The submit button should redirect the user to the main page (if form validations pass).
   * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill forms I entered valid data into.
+    * The website should inform me of the validations I failed to pass.
+    * I can try again without needing to refill forms I entered valid data into.
 
 ### Log in
 
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the `/login` page:
-    * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-      * So that I can try again without needing to refill forms I entered valid data into.
+* As an unregistered and unauthorized user, I should be able to log in by clicking the "Log in" button.
+  * When I click the "Log in" button, a modal appears that contains the log in form.
+    * The log in form has the fields email/username and password. Below is a "Log In" button.
+    * The log in button should redirect the user to the main page (if form validations pass).
+  * When I enter invalid data on the log-in form:
+    * The website should inform me of the validations I failed to pass.
+    * I can try again without needing to refill forms I entered valid data into.
 
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
-    * I can click on a Demo User button to log me in and allow me access as a normal user.
-      * So that I can test the site's features and functionality without needing to stop and enter credentials.
+* As an unregistered and unauthorized user, I should be able to sign in as a demo user.
+  * When I'm on the landing page, I should see a "Demo User Log In" button below the "Sign Up" and "Log In".
+    * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ### Log Out
 
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-  * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-      * So that I can easily log out to keep my information secure.
-
+* As a logged in user, I should be able to log out from the User Management dropdown menu.
+  * On the dropdown menu, there is a "Log Out" button.
+     * When clicked, the user is logged out and redirected to the landing page.
 
 ## Servers
 
 ### Join a Server
 
 -   As a logged in user, I should be able to view all servers.
-    -   When I click the "View All Servers" button, a modal pops up, and it lists all servers.
-        -   If I click a server on the list, I join the server as a member.
-        -   As a member on this new server, I cannot modify any channels or the server itself.
+-   If I log in and belong to no servers, a modal appears, directing me to choose one of the following servers in order to continue using the app.
+    -   If I hover over a server on the list, a tooltip appears that says "Join [title of server]".
+    -   If I click a server on the list, I join the server as a member.
+    -   As a member on this new server, I cannot modify any channels or the server itself.
 
 ### Create a Server
 
 -   As a logged in user, I should be able to create a new server.
-    -   When I click the "Create a Server" button, a modal pops up that contains a new server form.
+    -   When I click the "Create a Server" button, a modal appears that contains a new server form.
         -   The form has the fields name, description, and imageUrl.
         -   The submit button on the bottom says "Create Server"
         -   If I don't fill out these fields properly, I get validation errors specifying the issue on each field
