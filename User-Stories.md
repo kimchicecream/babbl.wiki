@@ -1,8 +1,5 @@
-# User Stories
 
-This page describes the functionality of babbl through the eyes of a user!
-
-## Overall Functionality
+# Welcome to babbl!
 
 Below is a description of the functionality of babbl. Any changes initiated by any user is automatically populated on any other users' clients. They should not need to refresh the page to see updates.
 
