@@ -57,7 +57,7 @@ Table Reactions {
   id int [primary key]
   messageId int
   userId int
-emoji int
+  emoji int
 }
 ```
 User reactions to messages are stored in the Reactions table, which includes an emoji that stores a reaction and references to both the message being reacted to ('messageId') and the user who reacted ('userId').
@@ -72,7 +72,7 @@ Table ServerMembership {
 ```
 User memberships to servers are stored in the ServerMembership table. It references the user ('userId') and the server they are a part of ('serverId').
 
-## Channel
+## Channel Membership Table
 ```
 Table ChannelMembership {
   id int [primary key]
