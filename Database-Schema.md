@@ -57,9 +57,10 @@ Table Reactions {
   id int [primary key]
   messageId int
   userId int
+emoji int
 }
 ```
-User reactions to messages are stored in the Reactions table, which includes references to both the message bring being reacted to ('messageId') and the user who reacted ('userId').
+User reactions to messages are stored in the Reactions table, which includes an emoji that stores a reaction and references to both the message bring being reacted to ('messageId') and the user who reacted ('userId').
 
 ## Server Membership Table
 ```
