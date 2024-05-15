@@ -121,29 +121,29 @@ Below is a description of the functionality of babbl. Any changes initiated by a
 
 ### Viewing Messages in a Channel
 - As a logged-in user in a channel that I joined, I should be able to view all messages in the channel so that I can follow discussions and interact with other members.
-  -     I should be able to scroll through the history of messages in the channel.
-  -     Messages should show the time of posting, the username of the sender, and the profile picture of the sender.
-  -     Each message should display the associated reactions (if any).
-  -     New messages should appear in real-time without needing to refresh the page.
+  - I should be able to scroll through the history of messages in the channel.
+  - Messages should show the time of posting, the username of the sender, and the profile picture of the sender.
+  - Each message should display the associated reactions (if any).
+  - New messages should appear in real-time without needing to refresh the page.
 
 ### Creating New Messages
 - As a logged-in user in a channel I joined, I want to be able to post new messages in the channel so that I can engage in ongoing discussions and share my thoughts.
-  -	On the channel page, there should be a text input box where I can type my message.
-  -	I should have the option to send the message by clicking a "Send" button/icon.
-  -	After sending, the message should appear in the channel's message list without needing to refresh the page.
+  - On the channel page, there should be a text input box where I can type my message.
+  - I should have the option to send the message by clicking a "Send" button/icon.
+After sending, the message should appear in the channel's message list without needing to refresh the page.
 
 ### Updating Messages
--    As a logged-in user in a channel I joined, I want to be able to edit messages I have sent so that I can correct errors or update information.
-  -     Next to each message I have sent, there should be an "Edit" option upon hover.
-  -     Clicking "Edit" should replace the message with a text input containing the current message content, allowing me to make modifications.
-  -     I should be able to submit the updated message by pressing the "Enter" key.
-  -     The updated message should immediately reflect in the channel, and there should be an indication ("edited") that the message has been modified.
+- As a logged-in user in a channel I joined, I want to be able to edit messages I have sent so that I can correct errors or update information.
+  - Next to each message I have sent, there should be an "Edit" option upon hover.
+  - Clicking "Edit" should replace the message with a text input containing the current message content, allowing me to make modifications.
+  - I should be able to submit the updated message by pressing the "Enter" key.
+  - The updated message should immediately reflect in the channel, and there should be an indication ("edited") that the message has been modified.
 
 ### Deleting Messages
 - As a logged-in user in a channel I joined, I should be able to delete messages I have sent.
-  -	Next to each message I have sent, there should be a "Delete" option.
-  -	Clicking "Delete" should prompt a confirmation modal asking if I am sure I want to delete the message.
-  -	Upon confirming, the message should be removed from the channel immediately without refreshing for every user.
+  - Next to each message I have sent, there should be a "Delete" option.
+  - Clicking "Delete" should prompt a confirmation modal asking if I am sure I want to delete the message.
+  - Upon confirming, the message should be removed from the channel immediately without refreshing for every user.
 
 ## Reactions
 Reactions can only exist on messages.
