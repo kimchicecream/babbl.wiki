@@ -13,27 +13,37 @@
 * Logged out users are directed back to the sign up page.
 
 ## 2. Servers
-- Users should be able to view all publicly created servers.
-- Users should be able to create new servers.
-- Users should be able to update servers they created.
-- Users should be able to delete servers they created.
+- Users are able to view all created servers.
+  - When a user has no created server AND no joined servers, the messaging page will display two buttons to add or join servers.
+- Users are able to create new servers.
+  - When a user has no created server AND no joined servers, the messaging page will display two buttons to add or join servers.
+- Users are able to update servers they created.
+  - Dedicated update button when server icon is right-clicked
+- Users are able to delete servers they created.
+  - Dedicated update button when server icon is right-clicked
 
 ## 3. Channels
-- Users should be able to view all public channels in a server.
-- Users should be able to create new channels in a server they own.
-- Users should be able to update channels they created.
-- Users should be able to delete channels they created.
+- Users are able to view all channels in a server.
+- Users are able to create new channels in a server they own.
+- Users are able to update channels they created.
+- Users are able to delete channels they created.
   
 ## 4. Messages
-- Users should be able to view all messages in a channel.
-- Users should be able to create new messages.
-- Users should be able to update messages they sent.
-- Users should be able to delete messages they sent.
+- Users are able to view all messages in a channel.
+  - Only view messages that are specific to that channel when inside that channel.
+- Users are able to create new messages in any channel that they join.
+- Users are able to update messages they sent.
+  - Dedicated update button that appears when hovering over your message.
+- Users are able to delete messages they sent.
+  - Dedicated delete button that appears when hovering over your message.
 
 ## 5. Reactions
-- Users should be able to view all reactions on a message.
-- Users should be able to add reactions to a message.
-- Users should be able to remove their reaction(s) from a message.
+- Users are able to view all reactions on a message.
+- Users are able to add reactions to a message.
+  - Dedicated add reaction button appears when hovering over any message.
+- Users are able to remove their reaction(s) from a message.
+  - The reaction the user added also serves as the dedicated delete button.
+- Users are able to add more than on reaction to any message.
 
 ## 6. BONUS: Threads
 - Users should be able to view all threads within a channel.
