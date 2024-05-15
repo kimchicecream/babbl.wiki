@@ -72,6 +72,44 @@ This page describes the functionality of babbl through the eyes of a user.
     -   If I click "Delete Server", the modal doesn't close, and a new modal appears in the middle of the window asking if I am sure if I want to delete the server.
         -   If I click the confirm button in the new modal, the modals close and I am redirected to the home page.
 
+### Viewing Channels
+
+- As a user logged into the app, I want to browse through all channels within each server effortlessly, regardless of having joined the channel.
+
+- When I select a server from the nav bar on the left:
+  - I'm presented with a list of all channels available in that server.
+  - a default channel displays in the message feed
+- As a server owner, I want to have full visibility and control of all channels within my server.
+  - When I select a server from the Nav bar on the left:
+    - I can view a comprehensive list of all that server's channels.
+- As a Guest in another users server, also want to see all available channels.
+  - I can view all channels, and audit any message feeds with the choice to join the channel
+  - when viewing a channel of which I am not a member, the send message input field is replaced with a 'join conversation' button
+
+### Creating Channels
+
+- As a server owner, I want the ability to create new channels within my server.
+  - When I have selected a server I own and click the button for add a new channel:
+    - A 'Create Channel' Modal appears
+      - I can specify the channel's name
+      - upon submitting the create form, my channel exists in the channels feed
+      - this channel persists if I refresh the page, or log out
+
+### Updating Channels
+
+- As a Server Owner, I want to be able to update the settings of channels I've created.
+  - When I hover over a channel I created:
+    - A Modal with edit and delete options appears.
+      - I can modify the channel's name as needed.
+      - upon submit, this update persists in the database
+
+### Deleting Channels
+
+- As a Server Owner, I want the ability to remove channels I've created.
+  - When I hover over a channel I created:
+    - A Modal with edit and delete options appears.
+      - I can select the option to delete the channel permanently
+      - This successfully modifies the database
 
 
 ## Messages
