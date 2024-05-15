@@ -46,6 +46,7 @@ Table Messages {
   userId int
   channelId int
   imageUrl varchar
+  isEdited boolean
 }
 ```
 Messages are sent within channels are stored in the Messages table, which include a reference to the user who sent the message ('userId') and the channel it was sent in ('channelId'). It also includes a imageUrl column that implements a feature to send pictures are messages.
