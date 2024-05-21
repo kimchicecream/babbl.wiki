@@ -26,7 +26,7 @@ Table Servers {
   imageUrl varchar
 }
 ```
-The Servers table stores the name of the server, server picture ('imageUrl'), and a unique creatorId that traces back to the userId who made the server. Each server has a unique identifier ('id') as the primary key.
+The Servers table stores the name of the server, server picture ('imageUrl'), and a unique creatorId that traces back to the userId who made the server. Each server has a unique identifier ('id') as the primary key. The creatorId references a one to many relationship to the Users table id.
 
 ## Channels Table
 ```
