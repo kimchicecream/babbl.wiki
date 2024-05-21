@@ -1,6 +1,6 @@
 This database models Babbl's core functionalities. It consists of several tables that represent **users**, **servers**, **channels**, **messages**, **reactions**, and **server/channel memberships**.
 
-![Database Schema Image](https://i.postimg.cc/rmff5fNm/database-schema.png)
+![Database Schema Image](https://i.postimg.cc/vH5btnCy/database-schema.png)
 
 ## Users Table
 ```
