@@ -11,7 +11,7 @@ Below is a description of the functionality of babbl. Any changes initiated by a
 
 * As an unregistered and unauthorized user, I should be able to sign up for the website by clicking the "Sign Up" button.
   * When I click the "Sign Up" button, a modal appears that contains the signup form
-    * The form has fields for my email, username, first name, last name, password, and profile image upload. Below is a "Submit" button.
+    * The form has fields for my email, username, first name, last name, and password. Below is a "Submit" button.
     * The submit button should redirect the user to the main page (if form validations pass).
   * When I enter invalid data on the sign-up form:
     * The website should inform me of the validations I failed to pass.
@@ -30,7 +30,7 @@ Below is a description of the functionality of babbl. Any changes initiated by a
 ### Demo User
 
 * As an unregistered and unauthorized user, I should be able to sign in as a demo user.
-  * When I'm on the landing page, I should see a "Demo User Log In" button below the "Sign Up" and "Log In".
+  * When I'm on the landing page, I should see a "Demo User Log In" button next to the "Sign Up" and "Log In".
     * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ### Log Out
@@ -44,11 +44,11 @@ Below is a description of the functionality of babbl. Any changes initiated by a
 ### Join a Server
 
 -   As a logged in user, I should be able to view all servers.
--   If I log in and belong to no servers, the main page displays two buttons: "View all Servers" and "Create a Server". 
-    -   The "View all Servers" button directs me to a modal that lets me choose one of the following servers to join.
-    -   If I hover over a server on the list, a tooltip appears that says "Join [title of server]".
-    -   If I click a server on the list, I join the server as a member.
-    -   As a member on this new server, I cannot modify any channels or the server itself.
+    - If I don't see a new server that was created, a refresh of the page will refresh the "All Servers" list
+-   The "View all Servers" button directs me to a modal that lets me choose one of the following servers to join.
+-   If I hover over a server on the list, a tooltip appears that says "Join [title of server]".
+-   If I click a server on the list, I join the server as a member.
+-   As a member on this new server, I cannot modify any channels or the server itself.
 
 ### Create a Server
 
@@ -81,14 +81,13 @@ Below is a description of the functionality of babbl. Any changes initiated by a
 
 ### Viewing Channels
 
-- As a user logged into the app, I should be able to browse through all channels within each server, regardless of having joined the channel.
+- As a user logged into the app, I should be able to browse through all channels within each server.
 - When I select a server from the server nav bar:
   - The channel nav bar populates with a list of channels in that server.
   - The message feed populates with the first channel of the server.
 - As a server owner, I should be able to have full visibility and control of all channels within my server.
 - As a member of a server, I also want to see all available channels within the server.
-  - I can view all channels and audit any message feeds with the choice to join the channel.
-  - When viewing a channel of which I am not a member, the send message input field is replaced with a 'Join Conversation' button.
+  - I can view all channels and audit any message feeds.
 
 ### Creating Channels
 
@@ -110,14 +109,15 @@ Below is a description of the functionality of babbl. Any changes initiated by a
 ### Deleting Channels
 
 - As a server owner, I should be able to update the settings of channels I've created.
-  - When I hover over a channel "Edit" and "Delete" buttons appear.
+  - When I click on a channel "Edit" and "Delete" buttons appear in a dropdown.
+      - The first channel in a server should not be able to be deleted. Every other channel should have a "Delete" button in the dropdown.
       - If I select "Delete" then an confirm delete modal appears.
       - If I select "Confirm" then the modal closes, the channel no longer exists in the server's channel list, and the channel does not persist in the database.
 
 ## Messages
 
 ### Viewing Messages in a Channel
-- As a logged-in user in a channel that I joined, I should be able to view all messages in the channel so that I can follow discussions and interact with other members.
+- As a logged-in user in a channel, I should be able to view all messages in the channel so that I can follow discussions and interact with other members.
   - I should be able to scroll through the history of messages in the channel.
   - Messages should show the time of posting, the username of the sender, and the profile picture of the sender.
   - Each message should display the associated reactions (if any).
@@ -130,7 +130,7 @@ Below is a description of the functionality of babbl. Any changes initiated by a
 After sending, the message should appear in the channel's message list without needing to refresh the page.
 
 ### Updating Messages
-- As a logged-in user in a channel I joined, I want to be able to edit messages I have sent so that I can correct errors or update information.
+- As a logged-in user in a channel, I want to be able to edit messages I have sent so that I can correct errors or update information.
   - Next to each message I have sent, there should be an "Edit" option upon hover.
   - Clicking "Edit" should replace the message with a text input containing the current message content, allowing me to make modifications.
   - I should be able to submit the updated message by pressing the "Enter" key.
@@ -147,8 +147,8 @@ Reactions can only exist on messages.
 
 ### Reacting to a message
 - As a member of a channel, I can react (add an emoji) to any of the messages in that channel.
-  - All messages have a default grayed-out 'reaction icon' button. This button comes into view when hovered over a specific message. When clicked, a reaction selection modal pops up for me to choose a reaction to attach onto that specific message.
-  - After clicking a reaction from the reaction selection modal, the modal closes and a reaction takes the place of the default grayed-out 'reaction icon' button. My added reaction is still a button that when hovered over, is highlighted. The highlight indicates that it can be pressed again.
+  - All messages have a 'reaction icon' button. This button comes into view when hovered over a specific message. When clicked, a reaction selection modal pops up for me to choose a reaction to attach onto that specific message.
+  - After clicking a reaction from the reaction selection modal, the modal closes and a reaction renders on the message as a button.
       - When I press my reaction again, the reaction is removed from the message.
       - The reaction is also deleted from the database.
 
