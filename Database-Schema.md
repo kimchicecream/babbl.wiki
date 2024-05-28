@@ -82,3 +82,7 @@ Table ChannelMembership {
 }
 ```
 User memberships to channels are stored in the ChannelMembership table. It references the user ('userId') and the channel they are a part of ('channelId').
+
+
+![Drawing 2024-05-27 21 28 06 excalidraw](https://github.com/kimchicecream/babbl/assets/52815066/40776ee9-9cc6-410e-a79b-f8afd5374cfc)
+
