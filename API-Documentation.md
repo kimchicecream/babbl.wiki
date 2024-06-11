@@ -59,7 +59,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
--body
+    - Body:
 ```json
 {
     "created_at": "Tue, 11 Jun 2024 09:59:07 GMT",
@@ -83,7 +83,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
-- Body:
+    - Body:
 ```json
 {
     "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
@@ -106,7 +106,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
--body
+    - Body:
 ```json
 {
     "message": "User logged out"
@@ -124,7 +124,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
--body
+    - Body:
 ```json
 {
     "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
@@ -146,7 +146,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
--body:
+    - Body:
 ```json
 {
     "users": [
@@ -158,7 +158,7 @@ All endpoints that require authentication and the current user does not have the
             "updated_at": "Tue, 11 Jun 2024 09:42:18 GMT",
             "username": "Demo"
         },
-]
+    ]
 }
 ```
 
@@ -175,6 +175,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+    - Body:
 ```json
 [
     {
@@ -198,20 +199,17 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+    - Body:
 ```json
-
+{
+    "created_at": "Tue, 11 Jun 2024 14:38:39 GMT",
+    "creatorId": 1,
+    "id": 15,
+    "name": "test channel name",
+    "serverId": 1,
+    "updated_at": "Tue, 11 Jun 2024 14:38:39 GMT"
+}
 ```
-
-### Delete a Channel
-
-- Request: 
-    - Method: GET
-    - URL: `{{base_url}}/api/channels/{{channelId}}/delete`
-- Description: Deletes a specific channel.
-- Response: 
-    - Status Code: 200
-    - Headers:
-        - Content-Type: application/json
 
 ### Edit Channel
 
@@ -224,7 +222,29 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+    - Body:
+```json
+{
+    "created_at": "Tue, 11 Jun 2024 14:38:39 GMT",
+    "creatorId": 1,
+    "id": 15,
+    "name": "test edited name",
+    "serverId": 1,
+    "updated_at": "Tue, 11 Jun 2024 14:39:39 GMT"
+}
+```
 
+### Delete a Channel
+
+- Request: 
+    - Method: GET
+    - URL: `{{base_url}}/api/channels/{{channelId}}/delete`
+- Description: Deletes a specific channel.
+- Response: 
+    - Status Code: 200
+    - Headers:
+        - Content-Type: application/json
+    - Body: `"Success!"`
 
 ### Join a Channel
 
@@ -236,6 +256,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+    - Body: "success"
 
 ### Leave a Channel
 
@@ -247,6 +268,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+    - Body: "success"
 
 ### Channel Members
 
@@ -258,6 +280,35 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+    - Body:
+```json
+{
+    "1": {
+        "created_at": "Fri, 24 May 2024 01:56:11 GMT",
+        "email": "demo@aa.io",
+        "id": 1,
+        "imageUrl": "google.com",
+        "updated_at": "Fri, 24 May 2024 01:56:11 GMT",
+        "username": "Demo"
+    },
+    "2": {
+        "created_at": "Fri, 24 May 2024 01:56:11 GMT",
+        "email": "chris@aa.io",
+        "id": 2,
+        "imageUrl": "https://scontent-lax3-1.xx.fbcdn.net/v/t1.18169-9/29133197_1569947729793609_6420848725298898388_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=5f2048&_nc_ohc=8I6j9FKTzOgQ7kNvgEyThH-&_nc_ht=scontent-lax3-1.xx&oh=00_AYBwDhjAXxESJOtcB70ONkMtc47nm4fUYnbbK4Pz5dCkSg&oe=66765878",
+        "updated_at": "Fri, 24 May 2024 01:56:11 GMT",
+        "username": "Chris"
+    },
+    "3": {
+        "created_at": "Fri, 24 May 2024 01:56:11 GMT",
+        "email": "bobby@aa.io",
+        "id": 3,
+        "imageUrl": "google.com",
+        "updated_at": "Fri, 24 May 2024 01:56:11 GMT",
+        "username": "Bobby"
+    }
+}
+```
 
 
 ## SERVER ROUTES
@@ -273,7 +324,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
-- body
+    - Body:
 ```json
 {
     "1": {
@@ -304,7 +355,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
-- body
+    - Body:
 ```json
 {
     "1": {
@@ -334,7 +385,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
--body
+    - Body:
 ```json
 {
     "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
@@ -363,6 +414,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+    - Body:
 ```json
 {
     "created_at": "Tue, 11 Jun 2024 10:10:54 GMT",
@@ -387,6 +439,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+    - Body:
 ```json
 {
     "message": "success"
@@ -405,6 +458,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+    - Body:
 ```json
 {
     "message": "success"
@@ -422,6 +476,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+    - Body:
 ```json
 {
     "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
@@ -453,7 +508,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
-- body:
+    - Body:
 ```json
 [
     {
@@ -497,29 +552,19 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
-
-
-### Delete Message by ID
-
-- Request: 
-    - Method: DELETE
-    - URL: `{{base_url}}/api/messages/{{messageId}}/delete`
-- Description: Deletes a specific message by its ID.
-- Response: 
-    - Status Code: 200
-    - Headers:
-        - Content-Type: application/json
-
-### Delete Reaction
-
-- Request: 
-    - Method: DELETE
-    - URL: `{{base_url}}/api/reactions/{{reactionId}}/delete`
-- Description: Deletes a specific reaction.
-- Response: 
-    - Status Code: 200
-    - Headers:
-        - Content-Type: application/json
+    - Body:
+```json
+{
+    "channelId": 1,
+    "created_at": "Tue, 11 Jun 2024 14:19:44 GMT",
+    "id": 71,
+    "imageUrl": null,
+    "isEdited": false,
+    "message": "test message",
+    "updated_at": "Tue, 11 Jun 2024 14:19:44 GMT",
+    "userId": 1
+}
+```
 
 ### Edit Message by ID
 
@@ -532,6 +577,31 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+    - Body:
+```json
+{
+    "channelId": 1,
+    "created_at": "Tue, 11 Jun 2024 14:19:44 GMT",
+    "id": 71,
+    "imageUrl": "",
+    "isEdited": true,
+    "message": "edited message",
+    "updated_at": "Tue, 11 Jun 2024 14:24:17 GMT",
+    "userId": 1
+}
+```
+
+### Delete Message by ID
+
+- Request: 
+    - Method: DELETE
+    - URL: `{{base_url}}/api/messages/{{messageId}}/delete`
+- Description: Deletes a specific message by its ID.
+- Response: 
+    - Status Code: 200
+    - Headers:
+        - Content-Type: application/json
+    - Body: `"Success!"`
 
 ### Add Reaction
 
@@ -544,6 +614,35 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+    - Body:
+```json
+{
+    "emojiId": 1,
+    "id": 40,
+    "messageId": 71,
+    "userId": 1
+}
+```
+
+### Delete Reaction
+
+- Request: 
+    - Method: DELETE
+    - URL: `{{base_url}}/api/reactions/{{reactionId}}/delete`
+- Description: Deletes a specific reaction.
+- Response: 
+    - Status Code: 200
+    - Headers:
+        - Content-Type: application/json
+    - Body:
+```json
+{
+    "emojiId": 1,
+    "id": 40,
+    "messageId": 71,
+    "userId": 1
+}
+```
 
 
 ## MISCELLANEOUS
