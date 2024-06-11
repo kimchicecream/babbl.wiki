@@ -48,15 +48,6 @@ All endpoints that require authentication and the current user does not have the
 
 ### Authenticate
 
-- Request: 
-    - Method: GET
-    - URL: `{{base_url}}/api/auth/`
-- Description: Authenticates a user.
-- Response: 
-    - Status Code: 200
-    - Headers:
-        - Content-Type: application/json
-
 ### Sign Up
 
 - Request: 
@@ -65,9 +56,21 @@ All endpoints that require authentication and the current user does not have the
     - Body: form-data
 - Description: Creates a new user and logs them in.
 - Response: 
-    - Status Code: 201
+    - Status Code: 200
     - Headers:
         - Content-Type: application/json
+-body
+```json
+{
+    "created_at": "Tue, 11 Jun 2024 09:59:07 GMT",
+    "email": "test1@aa.io",
+    "id": 6,
+    "imageUrl": null,
+    "updated_at": "Tue, 11 Jun 2024 09:59:07 GMT",
+    "username": "Tester"
+}
+
+```
 
 ### Login
 
@@ -103,6 +106,13 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+-body
+```json
+{
+    "message": "User logged out"
+}
+```
+
 
 ### Get User by ID
 
@@ -114,6 +124,17 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+-body
+```json
+{
+    "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+    "email": "demo@aa.io",
+    "id": 1,
+    "imageUrl": "",
+    "updated_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+    "username": "Demo"
+}
+```
 
 ### Get All Users
 
@@ -125,7 +146,21 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
-
+-body:
+```json
+{
+    "users": [
+        {
+            "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+            "email": "demo@aa.io",
+            "id": 1,
+            "imageUrl": "",
+            "updated_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+            "username": "Demo"
+        },
+....]
+}
+```
 
 ## CHANNEL ROUTES
 ---
