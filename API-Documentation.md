@@ -158,7 +158,7 @@ All endpoints that require authentication and the current user does not have the
             "updated_at": "Tue, 11 Jun 2024 09:42:18 GMT",
             "username": "Demo"
         },
-....]
+...]
 }
 ```
 
@@ -175,6 +175,17 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+```json
+[
+    {
+        "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+        "creatorId": 1,
+        "id": 1,
+        "name": "General",
+        "serverId": 1,
+        "updated_at": "Tue, 11 Jun 2024 09:42:18 GMT"
+    },
+```
 
 
 ### New Channel
@@ -187,6 +198,9 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+```json
+
+```
 
 ### Delete a Channel
 
@@ -258,6 +272,26 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+- body
+```json
+{
+    "1": {
+        "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+        "creatorId": 1,
+        "description": "Lovers of Minecraft rejoice!!!",
+        "id": 1,
+        "imageUrl": "https://static.wikia.nocookie.net/minecraft/images/f/fe/GrassNew.png/revision/latest/scale-to-width/360?cb=20190903234415",
+        "name": "MineCraft 4EVERRRRR",
+        "updated_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+        "users": [
+            1,
+            2,
+            3
+        ]
+    },
+}
+
+```
 
 ### Get Servers by User ID
 
@@ -269,6 +303,25 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+- body
+```json
+{
+    "1": {
+        "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+        "creatorId": 1,
+        "description": "Lovers of Minecraft rejoice!!!",
+        "id": 1,
+        "imageUrl": "https://static.wikia.nocookie.net/minecraft/images/f/fe/GrassNew.png/revision/latest/scale-to-width/360?cb=20190903234415",
+        "name": "MineCraft 4EVERRRRR",
+        "updated_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+        "users": [
+            1,
+            2,
+            3
+        ]
+    },
+}
+```
 
 ### Delete Server
 
@@ -280,6 +333,23 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+-body
+```json
+{
+    "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+    "creatorId": 1,
+    "description": "Join us for some CoD action!",
+    "id": 5,
+    "imageUrl": "https://yt3.googleusercontent.com/Wz_UJUsKf5PQzlWBhSf0VfshMQbahqDf6byz2uXcSEp9L5nseaCqiYWoagrYjDs3tIOVUqbYRSM=s900-c-k-c0x00ffffff-no-rj",
+    "name": "Call of Duty Crew",
+    "updated_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+    "users": [
+        1,
+        2,
+        3
+    ]
+}
+```
 
 ### Create New Server
 
@@ -292,6 +362,19 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+```json
+{
+    "created_at": "Tue, 11 Jun 2024 10:10:54 GMT",
+    "creatorId": 1,
+    "description": "create_server_test",
+    "id": 6,
+    "imageUrl": null,
+    "name": "create_server",
+    "updated_at": "Tue, 11 Jun 2024 10:10:54 GMT",
+    "users": []
+}
+```
+
 ### Join Server
 
 - Request: 
@@ -303,6 +386,12 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+```json
+{
+    "message": "success"
+}
+```
+
 
 ### Leave Server
 
@@ -315,6 +404,11 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+```json
+{
+    "message": "success"
+}
+```
 
 ### Edit Server
 
@@ -327,6 +421,22 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+```json
+{
+    "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+    "creatorId": 1,
+    "description": "Drop in and join the Fortnite frenzy!",
+    "id": 4,
+    "imageUrl": null,
+    "name": "Fortnite Fanatics edit",
+    "updated_at": "Tue, 11 Jun 2024 10:22:25 GMT",
+    "users": [
+        1,
+        2,
+        3
+    ]
+}
+```
 
 
 ## MESSAGE ROUTES
