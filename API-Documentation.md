@@ -80,6 +80,18 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+- Body:
+```json
+{
+    "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+    "email": "demo@aa.io",
+    "id": 1,
+    "imageUrl": "",
+    "updated_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+    "username": "Demo"
+}
+```
+
 
 ### Logout
 
