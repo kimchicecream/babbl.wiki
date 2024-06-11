@@ -158,7 +158,7 @@ All endpoints that require authentication and the current user does not have the
             "updated_at": "Tue, 11 Jun 2024 09:42:18 GMT",
             "username": "Demo"
         },
-...]
+]
 }
 ```
 
@@ -224,6 +224,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+
 
 ### Join a Channel
 
@@ -452,8 +453,41 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+- body:
+```json
+[
+    {
+        "channelId": 1,
+        "created_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+        "id": 1,
+        "imageUrl": null,
+        "isEdited": false,
+        "message": "Why did the scarecrow win an award? Because he was outstanding in his field!",
+        "reactions": {
+            "1": {
+                "emojiId": 2,
+                "id": 1,
+                "messageId": 1,
+                "userId": 2
+            },
+            "6": {
+                "emojiId": 1,
+                "id": 6,
+                "messageId": 1,
+                "userId": 3
+            }
+        },
+        "updated_at": "Tue, 11 Jun 2024 09:42:18 GMT",
+        "user": {
+            "imageUrl": "",
+            "username": "Demo"
+        },
+        "userId": 1
+    },
+```
 
 ### New Message
+
 
 - Request: 
     - Method: POST
@@ -463,6 +497,7 @@ All endpoints that require authentication and the current user does not have the
     - Status Code: 200
     - Headers:
         - Content-Type: application/json
+
 
 ### Delete Message by ID
 
